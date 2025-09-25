@@ -1,0 +1,2 @@
+# Required dependencies
+pyperclip==1.8.2
